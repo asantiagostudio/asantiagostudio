@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Araceli! <3
 
-<!--
-**asantiagostudio/asantiagostudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Information Systems student at Florida Gulf Coast University
 
-Here are some ideas to get you started:
+🔒 Aspiring Cybersecurity Professional
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- 💻 Learning C++ and Object-Oriented Programming
+- 🌱 Currently exploring cybersecurity fundamentals
+- 🎯 Interested in cybersecurity internships
+- 📚 Always working on improving my programming skills
+
+## Technical Skills
+
+### Languages
+- C/C++
+- HTML
+- CSS
+- Python
+- SQL
+
+### Tools
+- GitHub
+- CLion
+- PyCharm
+
+## Current Projects
+
+- 📊 Student Score Analyzer
+
+## Goals for 2026
+
+- Build cybersecurity projects
+- Earn a cybersecurity certification
+- Land a cybersecurity internship
+
+## Connect With Me
+
+- LinkedIn: https://linkedin.com/in/asantiagolopez/
+- Email: asantiagostudio@gmail.com
+
+Thanks for visiting my profile!
