@@ -25,10 +25,6 @@
 - CLion
 - PyCharm
 
-## Current Projects
-
-- 📊 Student Score Analyzer
-
 ## Goals for 2026
 
 - Build cybersecurity projects
